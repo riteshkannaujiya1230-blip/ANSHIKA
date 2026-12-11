@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090607">
+<title>A Story About Anshika ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090607;--panel:#160d10;--wine:#4a101f;--red:#a52b45;--pink:#e8a6b5;--muted:#b9a8ac;--white:#f8eef0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 15% 20%,#4a10201c,transparent 45%),radial-gradient(ellipse at 85% 80%,#9c29401b,transparent 42%)}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}.particle{position:absolute;color:#e8a6b5;opacity:0;animation:floatUp linear infinite;text-shadow:0 0 14px #e85d7d}
+@keyframes floatUp{0%{transform:translateY(10vh) scale(.5);opacity:0}15%{opacity:.55}85%{opacity:.3}100%{transform:translateY(-110vh) translateX(45px) scale(1.15);opacity:0}}
+.topbar{position:fixed;z-index:10;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(18px,5vw,70px);background:linear-gradient(#090607e8,transparent);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d7bdc4}
+.brand{font-weight:600;color:var(--pink)}.sound{border:1px solid #ffffff35;background:#120b0dcc;color:#f5dce3;border-radius:30px;padding:9px 14px;cursor:pointer;font:inherit;letter-spacing:1px}
+main{position:relative;z-index:1}.page{min-height:100svh;display:none;position:relative;align-items:center;justify-content:center;padding:110px 22px 100px;overflow:hidden;isolation:isolate}.page.active{display:flex;animation:pageIn .75s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.page:before{content:"";position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:.35;filter:saturate(.65)}
+.page:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090607f2,#090607a8 55%,#090607e8)}
+#p1:before{background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85');opacity:.42}
+#p2:before{background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2000&q=85');opacity:.32}
+#p4:before{background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2000&q=85');opacity:.25}
+#p8:before{background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=2000&q=85');opacity:.24}
+.wrap{width:min(900px,100%);margin:auto;text-align:center}.eyebrow{font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--pink);margin-bottom:24px}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:1.02;margin:0 0 24px}h1{font-size:clamp(4rem,11vw,8.7rem)}h2{font-size:clamp(3rem,7vw,5.5rem)}
+.accent{color:var(--pink);font-style:italic}.lead{max-width:610px;margin:0 auto;color:#dfcfd3;font-size:clamp(15px,2vw,19px);line-height:1.9;font-weight:300}
+.rule{width:64px;height:1px;background:linear-gradient(90deg,transparent,var(--red),transparent);margin:30px auto}
+.primary,.navbtn{border:1px solid #d87991a8;background:linear-gradient(135deg,#65172c,#2b0d17);color:#fff4f6;padding:15px 25px;border-radius:3px;letter-spacing:1.5px;font:500 11px 'DM Sans';text-transform:uppercase;cursor:pointer;transition:.3s;box-shadow:0 12px 35px #0005}
+.primary:hover,.navbtn:hover{transform:translateY(-3px);box-shadow:0 15px 40px #9c294044;background:linear-gradient(135deg,#84233d,#40101f)}
+button:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
+.small-note{font-size:11px;color:#a58f95;letter-spacing:1px;margin-top:25px}
+.name-reveal{font-family:'Parisienne',cursive;font-size:clamp(5rem,16vw,11rem);color:#f2c4ce;text-shadow:0 0 45px #c63b5b66;animation:glow 3.5s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 65px #e75a7d99,0 0 120px #7a1b34aa}}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:42px 0 0;text-align:left}
+.memory{min-height:185px;padding:22px;background:linear-gradient(145deg,#261118d9,#100a0de8);border:1px solid #b14a613d;position:relative;backdrop-filter:blur(8px);transition:.3s}
+.memory:hover{transform:translateY(-5px);border-color:#d87991}.memory .num{font-size:10px;color:var(--pink);letter-spacing:3px}.memory textarea{width:100%;min-height:95px;resize:vertical;background:transparent;border:0;color:#e8d9dd;font:300 14px/1.7 'DM Sans';outline:none;margin-top:12px}.memory textarea::placeholder{color:#927d84}
+.quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.45;color:#f2dce2;max-width:760px;margin:0 auto}
+.reveal-line{opacity:0;transform:translateY(15px);animation:reveal .8s ease forwards}.reveal-line:nth-child(2){animation-delay:.35s}.reveal-line:nth-child(3){animation-delay:.7s}@keyframes reveal{to{opacity:1;transform:none}}
+.letter-shell{width:min(650px,100%);margin:0 auto;perspective:1200px}
+.envelope{position:relative;margin:25px auto 0;width:min(490px,100%);height:280px;background:linear-gradient(145deg,#541626,#210b12);border:1px solid #c96a804d;box-shadow:0 25px 80px #0009;cursor:pointer;transition:.8s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.5%,#8c3047 50%,transparent 50.5%),linear-gradient(35deg,transparent 49.5%,#6b1b31 50%,transparent 50.5%);opacity:.55}
+.flap{position:absolute;inset:0 0 auto;height:55%;background:linear-gradient(135deg,#7c2940,#40101f);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;top:44%;left:50%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;background:#b94b67;display:grid;place-items:center;box-shadow:0 0 22px #e85d7d66}
+.envelope.open .flap{transform:rotateX(180deg);z-index:0}.envelope.open{background:#f1dce0}
+.letter{position:absolute;z-index:2;left:7%;right:7%;bottom:8%;height:76%;background:#f1e4e4;color:#372027;padding:25px 25px 18px;text-align:left;transform:translateY(0);transition:1s;overflow:auto;box-shadow:0 4px 20px #0004}
+.envelope:not(.open) .letter{transform:translateY(8%);opacity:.9}.letter h3{font:italic 28px 'Cormorant Garamond';margin:0 0 10px;color:#70253a}.letter p{font:14px/1.75 'Cormorant Garamond',serif;margin:0;white-space:pre-line}
+.open-hint{color:#d6b5be;font-size:11px;letter-spacing:2px;margin-top:18px}
+.heart-wrap{margin:35px auto 10px;display:grid;place-items:center}.heart{font-size:76px;line-height:1;cursor:pointer;filter:drop-shadow(0 0 22px #c83c5e77);transition:.3s;user-select:none}.heart:hover{transform:scale(1.12)}.heart.beat{animation:beat .65s ease}@keyframes beat{0%,100%{transform:scale(1)}25%{transform:scale(1.28)}50%{transform:scale(.95)}75%{transform:scale(1.15)}}
+.heart-caption{font-size:12px;color:#c4aab1;letter-spacing:1px;min-height:20px}
+.signature{font-family:'Parisienne',cursive;color:#e8a6b5;font-size:clamp(2.2rem,6vw,3.8rem);margin-top:28px}
+.footerline{position:fixed;z-index:10;bottom:0;left:0;width:100%;padding:14px 18px 17px;background:linear-gradient(transparent,#090607f0 35%);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.progress{display:flex;gap:5px;align-items:center}.dot{height:3px;width:18px;background:#65404b;transition:.3s}.dot.on{background:#e58da3;width:30px}
+.navcontrols{display:flex;gap:8px}.navbtn{padding:11px 15px;font-size:10px}.navbtn:disabled{opacity:.25;cursor:not-allowed;transform:none}
+.page-count{font-size:10px;color:#bba5ac;letter-spacing:2px;white-space:nowrap}
+@media(max-width:650px){.topbar{padding:15px 17px}.memory-grid{grid-template-columns:1fr;gap:10px}.memory{min-height:135px}.page{padding:100px 20px 100px}.footerline{padding:12px 14px 15px}.navbtn{padding:10px 12px}.dot{width:10px}.dot.on{width:19px}.page-count{display:none}.envelope{height:330px}.letter{padding:18px}.letter p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="particles" aria-hidden="true"></div>
+<header class="topbar"><div class="brand">A story about Anshika</div><button class="sound" id="musicBtn" type="button">♫ Music: Off</button></header>
+<main>
+<section class="page active" id="p1">
+ <div class="wrap"><div class="eyebrow">A personal story · made with sincerity</div><h1>Hey <span class="accent">Anshika...</span></h1><p class="lead">There's a little story I always wanted to tell.</p><div class="rule"></div><button class="primary" onclick="go(1)">Enter My World <span>♥</span></button><p class="small-note">A quiet story, told from the heart.</p></div>
+</section>
+<section class="page" id="p2">
+ <div class="wrap"><div class="eyebrow">Chapter 01 · The beginning</div><h2>It Started<br><span class="accent">at School.</span></h2><div class="rule"></div><p class="lead">Some stories don't begin with conversations. Sometimes, they begin with just one glance. That's how my little story started when I first noticed you at school.</p><p class="small-note">Some beginnings are quiet. They still stay with us.</p></div>
+</section>
+<section class="page" id="p3">
+ <div class="wrap"><div class="eyebrow">Chapter 02 · A name to remember</div><h2>Some names just <span class="accent">stay.</span></h2><div class="name-reveal">Anshika</div><div class="rule"></div><p class="lead">Some names become special without any reason. And somehow, yours became one of my favourites.</p></div>
+</section>
+<section class="page" id="p4">
+ <div class="wrap"><div class="eyebrow">Chapter 03 · Little memories</div><h2>Some Moments <span class="accent">Stay.</span></h2><p class="lead">Add only the memories that are genuinely yours. These spaces are yours to edit.</p>
+  <div class="memory-grid">
+   <article class="memory"><div class="num">MEMORY 01</div><textarea placeholder="Write a real memory here..."></textarea></article>
+   <article class="memory"><div class="num">MEMORY 02</div><textarea placeholder="Write a real memory here..."></textarea></article>
+   <article class="memory"><div class="num">MEMORY 03</div><textarea placeholder="Write a real memory here..."></textarea></article>
+  </div><p class="small-note">No invented moments. Only what you choose to remember.</p>
+ </div>
+</section>
+<section class="page" id="p5">
+ <div class="wrap"><div class="eyebrow">Chapter 04 · What stayed inside</div><h2>Things I <span class="accent">Never Said.</span></h2><div class="rule"></div><p class="quote reveal-line">Maybe I never found the perfect words,</p><p class="quote reveal-line">but there were feelings I quietly carried.</p><p class="quote reveal-line">Not every feeling needs to be spoken to be real.</p></div>
+</section>
+<section class="page" id="p6">
+ <div class="wrap"><div class="eyebrow">Chapter 05 · A letter</div><h2>Dear <span class="accent">Anshika...</span></h2><div class="letter-shell">
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter" onclick="openLetter()">
+   <div class="flap"></div><div class="seal">♥</div>
+   <div class="letter"><h3>Dear Anshika,</h3><p id="typedLetter"></p></div>
+  </div><div class="open-hint" id="letterHint">TAP THE ENVELOPE TO OPEN</div>
+ </div></div>
+</section>
+<section class="page" id="p7">
+ <div class="wrap"><div class="eyebrow">Chapter 06 · With respect</div><h2>One Thing I Want<br><span class="accent">You to Know.</span></h2><div class="rule"></div><p class="lead">I don't expect anything from you, Anshika. Your happiness and choices matter. I just wanted to express my feelings honestly, without expecting anything in return.</p>
+  <div class="heart-wrap"><div class="heart" id="heart" role="button" tabindex="0" aria-label="Tap the heart">♡</div><div class="heart-caption" id="heartCaption">A little feeling, with no expectations.</div></div>
+ </div>
+</section>
+<section class="page" id="p8">
+ <div class="wrap"><div class="eyebrow">The final chapter · For now</div><h2>Maybe Some Stories<br><span class="accent">Stay Unfinished.</span></h2><div class="rule"></div><p class="lead">Thank you for unknowingly becoming a beautiful part of my school memories. Some feelings are special, even when they remain unspoken.</p><div class="signature">With sincere feelings,<br>RITESH.FRX</div><p class="small-note">A story shared honestly, with no expectations.</p><button class="primary" onclick="go(0)" style="margin-top:25px">Read Again ↗</button></div>
+</section>
+</main>
+<footer class="footerline"><div class="progress" id="progress"></div><div class="page-count" id="pageCount">01 / 08</div><div class="navcontrols"><button class="navbtn" id="prev" onclick="go(current-1)" disabled>← Previous</button><button class="navbtn" id="next" onclick="go(current+1)">Next →</button></div></footer>
+<audio id="bgMusic" loop preload="none">
+ <source src="https://cdn.pixabay.com/download/audio/2022/10/25/audio_946b8c7c9b.mp3?filename=beautiful-piano-music-124944.mp3" type="audio/mpeg">
+</audio>
+<script>
+let current=0, musicOn=false, letterOpened=false, typingTimer=null;
+const pages=[...document.querySelectorAll('.page')], progress=document.getElementById('progress');
+for(let i=0;i<8;i++){const d=document.createElement('span');d.className='dot'+(i===0?' on':'');progress.appendChild(d)}
+function go(index){
+ if(index<0||index>7)return;
+ pages[current].classList.remove('active');current=index;pages[current].classList.add('active');
+ document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===current));
+ document.getElementById('pageCount').textContent=String(current+1).padStart(2,'0')+' / 08';
+ document.getElementById('prev').disabled=current===0;
+ document.getElementById('next').disabled=current===7;
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1)});
+const music=document.getElementById('bgMusic'),musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{try{if(!musicOn){await music.play();musicOn=true;musicBtn.textContent='♫ Music: On'}else{music.pause();musicOn=false;musicBtn.textContent='♫ Music: Off'}}catch(e){musicBtn.textContent='♫ Music unavailable'}});
+const letterText="I don't know how to explain everything perfectly. I just wanted you to know that somewhere between ordinary school days, you became someone special to me. I never wanted to make things complicated. I simply wanted to express what I genuinely felt.";
+function openLetter(){const env=document.getElementById('envelope');if(letterOpened)return;letterOpened=true;env.classList.add('open');document.getElementById('letterHint').textContent='A FEW WORDS, FROM THE HEART';const target=document.getElementById('typedLetter');let i=0;typingTimer=setInterval(()=>{target.textContent+=letterText[i++]||'';if(i>=letterText.length)clearInterval(typingTimer)},28)}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+const heart=document.getElementById('heart'),caption=document.getElementById('heartCaption');
+function tapHeart(){heart.classList.remove('beat');void heart.offsetWidth;heart.classList.add('beat');heart.textContent=heart.textContent==='♡'?'♥':'♡';caption.textContent=heart.textContent==='♥'?'A feeling can be sincere and still ask for nothing.':'A little feeling, with no expectations.'}
+heart.addEventListener('click',tapHeart);heart.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tapHeart()}});
+const particles=document.getElementById('particles');
+for(let i=0;i<18;i++){let p=document.createElement('span');p.className='particle';p.textContent=Math.random()>.5?'♡':'·';p.style.left=Math.random()*100+'%';p.style.bottom=(-Math.random()*100)+'px';p.style.fontSize=(10+Math.random()*16)+'px';p.style.animationDuration=(12+Math.random()*16)+'s';p.style.animationDelay=(-Math.random()*25)+'s';particles.appendChild(p)}
+</script>
+</body></html>
